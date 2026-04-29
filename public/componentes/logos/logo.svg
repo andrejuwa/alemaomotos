@@ -1,0 +1,29 @@
+<svg width="600" height="150" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .title {
+        font-family: "Times New Roman", serif;
+        font-size: 64px;
+        font-weight: bold;
+        letter-spacing: 4px;
+        }
+        .subtitle {
+        font-family: "Times New Roman", serif;
+        font-size: 24px;
+        letter-spacing: 3px;
+        }
+    </style>
+
+    <!-- Texto principal -->
+    <text x="50%" y="70" text-anchor="middle" class="title">
+        ALEMÃO
+    </text>
+
+    <!-- Linha inferior -->
+    <text x="50%" y="110" text-anchor="middle" class="subtitle">
+        MOTOS E CONSÓRCIOS
+    </text>
+
+    <!-- Linhas decorativas -->
+    <line x1="60" y1="20" x2="540" y2="20" stroke="black" stroke-width="2"/>
+    <line x1="60" y1="140" x2="540" y2="140" stroke="black" stroke-width="2"/>
+</svg>
